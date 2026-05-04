@@ -19,6 +19,6 @@ const citas = [
                 
                 const cita = citas[num - 1];
                 document.getElementById("textoFrase").innerText = `"${cita.t}"`;
-                document.getElementById("autorFrase").innerText = `— ${cita.a}`;
+                document.getElementById("autorFrase").innerText = `${cita.a}`;
             }, 150);
         }
